@@ -1,0 +1,510 @@
+when,inst,p1,p2,winner,r1,r2,secs,ai,support,cycle
+2026-12-15 02:20:46,A,Gengar,Braixen,Braixen,1,2,44.5,6/6,6,1
+2026-12-15 02:23:33,A,Pikachu Libre,Suicune,Suicune,0,2,54.4,6/6,2,1
+2026-12-15 02:25:01,A,Chandelure,Decidueye,Chandelure,2,0,50.4,6/6,12,1
+2026-12-15 02:26:35,A,Weavile,Decidueye,Decidueye,1,2,58.9,6/6,3,1
+2026-12-15 02:28:01,A,Garchomp,Aegislash,Garchomp,2,1,54.6,6/6,1,1
+2026-12-15 02:29:26,A,Sceptile,Decidueye,Decidueye,0,2,49.5,6/6,17,1
+2026-12-15 02:30:49,A,Gardevoir,Gengar,Gardevoir,2,0,47.6,6/6,5,1
+2026-12-15 02:32:16,A,Shadow Mewtwo,Machamp,Machamp,1,2,51.9,6/6,7,1
+2026-12-15 02:33:50,A,Blaziken,Aegislash,Blaziken,2,1,55.0,6/6,11,1
+2026-12-15 02:35:20,A,Charizard,Sceptile,Charizard,2,1,57.4,6/6,5,1
+2026-12-15 02:36:51,A,Charizard,Aegislash,Charizard,2,1,58.0,6/6,14,1
+2026-12-15 02:38:18,A,Shadow Mewtwo,Mewtwo,Mewtwo,1,2,52.7,6/6,8,1
+2026-12-15 02:39:47,A,Suicune,Blaziken,Blaziken,1,2,55.4,6/6,14,1
+2026-12-15 02:41:03,A,Croagunk,Darkrai,Croagunk,2,0,42.4,6/6,13,1
+2026-12-15 02:42:50,A,Decidueye,Pikachu Libre,Pikachu Libre,1,2,69.7,6/6,7,1
+2026-12-15 02:44:18,A,Darkrai,Suicune,Suicune,0,2,53.4,6/6,10,1
+2026-12-15 02:45:31,A,Lucario,Gengar,Lucario,2,0,38.1,6/6,16,1
+2026-12-15 02:47:08,A,Empoleon,Machamp,Machamp,1,2,65.4,6/6,5,1
+2026-12-15 02:48:58,A,Lucario,Charizard,Lucario,2,1,52.2,6/6,9,1
+2026-12-15 02:50:03,A,Scizor,Charizard,Scizor,2,0,30.0,6/6,15,1
+2026-12-15 02:51:27,A,Croagunk,Blaziken,Croagunk,2,0,49.0,6/6,17,1
+2026-12-15 02:52:36,A,Sceptile,Gengar,Sceptile,2,0,34.0,6/6,3,1
+2026-12-15 02:53:47,A,Weavile,Blastoise,Weavile,2,0,36.4,6/6,14,1
+2026-12-15 02:55:08,A,Suicune,Pikachu Libre,Suicune,2,0,44.2,6/6,11,1
+2026-12-15 02:56:42,A,Weavile,Pikachu Libre,Weavile,2,0,63.1,6/6,12,1
+2026-12-15 02:58:04,A,Braixen,Lucario,Braixen,2,0,45.5,6/6,16,1
+2026-12-15 02:59:11,A,Lucario,Pikachu,Pikachu,0,2,32.3,6/6,11,1
+2026-12-15 03:00:37,A,Mewtwo,Sceptile,Sceptile,1,2,54.7,6/6,15,1
+2026-12-15 03:01:54,A,Pikachu,Scizor,Pikachu,2,0,44.0,6/6,17,1
+2026-12-15 03:03:17,A,Blastoise,Scizor,Blastoise,2,0,48.4,6/6,2,1
+2026-12-15 03:04:47,A,Blastoise,Sceptile,Blastoise,2,1,53.7,6/6,1,1
+2026-12-15 03:05:51,A,Machamp,Aegislash,Machamp,2,0,27.9,6/6,5,1
+2026-12-15 03:07:01,A,Blastoise,Garchomp,Blastoise,2,0,37.6,6/6,11,1
+2026-12-15 03:08:26,A,Blastoise,Suicune,Suicune,0,2,41.4,6/6,4,1
+2026-12-15 03:09:33,A,Charizard,Lucario,Charizard,2,0,35.4,6/6,0,1
+2026-12-15 03:10:51,A,Garchomp,Pikachu Libre,Garchomp,2,0,43.5,6/6,9,1
+2026-12-15 03:12:33,A,Braixen,Machamp,Machamp,1,2,68.2,6/6,17,1
+2026-12-15 03:13:40,A,Empoleon,Weavile,Empoleon,2,0,32.5,6/6,13,1
+2026-12-15 03:15:23,A,Sceptile,Garchomp,Sceptile,2,1,66.2,6/6,1,1
+2026-12-15 03:16:38,A,Pikachu Libre,Aegislash,Aegislash,0,2,41.1,6/6,8,1
+2026-12-15 03:17:49,A,Blastoise,Mewtwo,Mewtwo,0,2,38.5,6/6,16,1
+2026-12-15 03:19:23,A,Aegislash,Suicune,Suicune,1,2,56.6,6/6,3,1
+2026-12-15 03:20:25,A,Mewtwo,Chandelure,Mewtwo,2,0,28.2,6/6,10,1
+2026-12-15 03:21:44,A,Pikachu,Decidueye,Decidueye,0,2,40.0,6/6,15,1
+2026-12-15 03:23:01,A,Sceptile,Charizard,Charizard,0,2,45.8,6/6,14,1
+2026-12-15 03:24:14,A,Darkrai,Shadow Mewtwo,Shadow Mewtwo,0,2,36.3,6/6,9,1
+2026-12-15 03:25:35,A,Gardevoir,Lucario,Gardevoir,2,0,42.8,6/6,6,1
+2026-12-15 03:27:03,A,Suicune,Gardevoir,Gardevoir,1,2,56.0,6/6,5,1
+2026-12-15 03:28:30,A,Chandelure,Pikachu Libre,Chandelure,2,1,56.9,6/6,3,1
+2026-12-15 03:29:36,A,Gardevoir,Aegislash,Gardevoir,2,0,29.9,6/6,2,1
+2026-12-15 06:49:32,A,Darkrai,Weavile,Darkrai,2,0,41.4,6/6,11,1
+2026-12-15 06:50:46,A,Blastoise,Machamp,Blastoise,2,0,38.1,6/6,15,1
+2026-12-15 06:52:07,A,Decidueye,Darkrai,Darkrai,0,2,46.6,6/6,6,1
+2026-12-15 06:53:37,A,Mewtwo,Gardevoir,Gardevoir,1,2,55.9,6/6,17,1
+2026-12-15 06:54:48,A,Decidueye,Shadow Mewtwo,Decidueye,2,0,33.4,6/6,10,1
+2026-12-15 06:56:30,A,Machamp,Mewtwo,Machamp,2,1,60.7,6/6,11,1
+2026-12-15 06:56:49,B,Chandelure,Scizor,Scizor,1,2,79.8,6/6,5,1
+2026-12-15 06:57:38,A,Shadow Mewtwo,Gardevoir,Gardevoir,0,2,30.5,6/6,4,1
+2026-12-15 06:58:23,B,Lucario,Chandelure,Lucario,2,1,54.8,6/6,8,1
+2026-12-15 06:59:14,A,Shadow Mewtwo,Lucario,Lucario,1,2,59.0,6/6,6,1
+2026-12-15 06:59:43,B,Decidueye,Braixen,Braixen,0,2,47.4,6/6,2,1
+2026-12-15 07:00:42,A,Mewtwo,Pikachu Libre,Pikachu Libre,0,2,49.1,6/6,14,1
+2026-12-15 07:00:53,B,Suicune,Shadow Mewtwo,Suicune,2,0,37.7,6/6,14,1
+2026-12-15 07:02:00,A,Blastoise,Aegislash,Blastoise,2,0,41.8,6/6,10,1
+2026-12-15 07:02:35,B,Pikachu Libre,Charizard,Charizard,1,2,68.1,6/6,13,1
+2026-12-15 07:03:47,A,Gengar,Lucario,Lucario,1,2,70.3,6/6,7,1
+2026-12-15 07:04:13,B,Machamp,Shadow Mewtwo,Machamp,2,1,62.4,6/6,16,1
+2026-12-15 07:05:18,A,Scizor,Darkrai,Scizor,2,0,53.2,6/6,17,1
+2026-12-15 07:05:50,B,Pikachu Libre,Weavile,Weavile,1,2,59.8,6/6,3,1
+2026-12-15 07:07:15,A,Garchomp,Gardevoir,Garchomp,2,1,83.5,6/6,3,1
+2026-12-15 07:07:39,B,Pikachu,Chandelure,Chandelure,1,2,77.5,6/6,11,1
+2026-12-15 07:08:38,A,Darkrai,Gardevoir,Gardevoir,0,2,48.7,6/6,0,1
+2026-12-15 07:08:54,B,Aegislash,Charizard,Charizard,0,2,43.1,6/6,5,1
+2026-12-15 07:10:17,A,Scizor,Gardevoir,Gardevoir,1,2,64.1,6/6,3,1
+2026-12-15 07:10:22,B,Machamp,Garchomp,Machamp,2,0,50.3,6/6,15,1
+2026-12-15 07:11:51,A,Gardevoir,Shadow Mewtwo,Gardevoir,2,1,57.6,6/6,13,1
+2026-12-15 07:12:01,B,Empoleon,Charizard,Charizard,1,2,67.5,6/6,5,1
+2026-12-15 07:13:29,A,Machamp,Empoleon,Machamp,2,1,65.5,6/6,14,1
+2026-12-15 07:14:06,B,Croagunk,Sceptile,Sceptile,1,2,85.2,6/6,6,1
+2026-12-15 07:14:51,A,Pikachu,Braixen,Pikachu,2,0,49.4,6/6,10,1
+2026-12-15 07:15:17,B,Chandelure,Garchomp,Chandelure,2,0,37.1,6/6,14,1
+2026-12-15 07:16:30,A,Gardevoir,Chandelure,Chandelure,1,2,66.2,6/6,6,1
+2026-12-15 07:16:58,B,Suicune,Charizard,Charizard,1,2,66.1,6/6,17,1
+2026-12-15 07:17:42,A,Pikachu,Blaziken,Pikachu,2,0,40.7,6/6,9,1
+2026-12-15 07:18:37,B,Mewtwo,Aegislash,Aegislash,1,2,67.7,6/6,6,1
+2026-12-15 07:19:00,A,Gardevoir,Darkrai,Gardevoir,2,0,41.7,6/6,9,1
+2026-12-15 07:20:15,B,Garchomp,Sceptile,Sceptile,0,2,63.7,6/6,10,1
+2026-12-15 07:20:31,A,Weavile,Shadow Mewtwo,Shadow Mewtwo,0,2,59.4,6/6,15,1
+2026-12-15 07:21:27,B,Blaziken,Garchomp,Blaziken,2,0,36.0,6/6,12,1
+2026-12-15 07:22:09,A,Blaziken,Gardevoir,Gardevoir,1,2,66.8,6/6,13,1
+2026-12-15 07:22:57,B,Gengar,Garchomp,Gengar,2,1,57.9,6/6,13,1
+2026-12-15 07:23:39,A,Darkrai,Sceptile,Sceptile,0,2,54.5,6/6,7,1
+2026-12-15 07:25:04,A,Blaziken,Sceptile,Sceptile,0,2,52.1,6/6,2,1
+2026-12-15 07:25:24,B,Darkrai,Garchomp,Garchomp,1,2,91.4,6/6,17,1
+2026-12-15 07:26:22,A,Suicune,Gengar,Gengar,0,2,45.5,6/6,6,1
+2026-12-15 07:27:31,B,Shadow Mewtwo,Scizor,Scizor,1,2,68.4,6/6,12,1
+2026-12-15 07:28:05,A,Blastoise,Decidueye,Decidueye,1,2,71.7,6/6,9,1
+2026-12-15 07:29:18,B,Croagunk,Decidueye,Decidueye,1,2,73.7,6/6,14,1
+2026-12-15 07:29:30,A,Blaziken,Machamp,Blaziken,2,0,51.7,6/6,16,1
+2026-12-15 07:31:03,B,Empoleon,Pikachu,Pikachu,0,2,68.8,6/6,7,1
+2026-12-15 07:31:31,A,Mewtwo,Scizor,Scizor,1,2,87.8,6/6,16,1
+2026-12-15 07:32:46,B,Charizard,Empoleon,Empoleon,1,2,68.2,6/6,14,1
+2026-12-15 07:33:03,A,Braixen,Scizor,Scizor,0,2,54.4,6/6,4,1
+2026-12-15 07:34:44,A,Decidueye,Weavile,Weavile,1,2,66.7,6/6,12,1
+2026-12-15 07:34:49,B,Pikachu Libre,Lucario,Lucario,1,2,88.3,6/6,3,1
+2026-12-15 07:36:18,B,Mewtwo,Croagunk,Mewtwo,2,0,51.1,6/6,12,1
+2026-12-15 07:36:23,A,Braixen,Weavile,Braixen,2,1,64.2,6/6,7,1
+2026-12-15 07:37:46,B,Lucario,Mewtwo,Mewtwo,0,2,48.3,6/6,10,1
+2026-12-15 07:38:31,A,Scizor,Machamp,Scizor,2,1,88.1,6/6,6,1
+2026-12-15 07:39:24,B,Charizard,Croagunk,Charizard,2,1,62.6,6/6,11,1
+2026-12-15 07:40:15,A,Empoleon,Pikachu Libre,Empoleon,2,1,71.8,6/6,8,1
+2026-12-15 07:40:53,B,Machamp,Gardevoir,Gardevoir,0,2,51.2,6/6,16,1
+2026-12-15 07:42:10,A,Sceptile,Suicune,Sceptile,2,1,77.9,6/6,3,1
+2026-12-15 07:42:28,B,Croagunk,Chandelure,Chandelure,0,2,59.7,6/6,1,1
+2026-12-15 07:43:36,A,Pikachu Libre,Empoleon,Empoleon,0,2,43.6,6/6,17,1
+2026-12-15 07:43:55,B,Chandelure,Charizard,Chandelure,2,0,49.8,6/6,9,1
+2026-12-15 07:45:08,A,Gengar,Pikachu,Pikachu,1,2,61.0,6/6,10,1
+2026-12-15 07:45:35,B,Decidueye,Garchomp,Decidueye,2,1,64.8,6/6,0,1
+2026-12-15 07:46:24,A,Lucario,Blastoise,Lucario,2,0,44.1,6/6,5,1
+2026-12-15 07:46:53,B,Weavile,Aegislash,Aegislash,0,2,41.0,6/6,13,1
+2026-12-15 07:48:40,A,Lucario,Braixen,Lucario,2,1,102.0,6/6,7,1
+2026-12-15 07:48:53,B,Decidueye,Gardevoir,Decidueye,2,1,91.9,6/6,1,1
+2026-12-15 07:50:29,A,Chandelure,Blastoise,Blastoise,1,2,74.2,6/6,14,1
+2026-12-15 07:50:56,B,Charizard,Decidueye,Decidueye,1,2,86.7,6/6,13,1
+2026-12-15 07:52:45,A,Decidueye,Scizor,Decidueye,2,1,100.3,6/6,9,1
+2026-12-15 07:53:06,B,Aegislash,Blastoise,Aegislash,2,1,97.3,6/6,1,1
+2026-12-15 07:54:27,A,Braixen,Blaziken,Blaziken,1,2,63.9,6/6,14,1
+2026-12-15 07:54:55,B,Garchomp,Mewtwo,Mewtwo,1,2,74.1,6/6,7,1
+2026-12-15 07:56:22,A,Decidueye,Lucario,Lucario,1,2,76.9,6/6,3,1
+2026-12-15 07:56:54,B,Scizor,Chandelure,Scizor,2,1,85.9,6/6,14,1
+2026-12-15 07:57:41,A,Aegislash,Lucario,Lucario,0,2,40.2,6/6,13,1
+2026-12-15 07:58:58,B,Braixen,Darkrai,Darkrai,0,2,67.7,6/6,10,1
+2026-12-15 07:59:35,A,Empoleon,Aegislash,Empoleon,2,1,81.8,6/6,0,1
+2026-12-15 08:01:01,B,Shadow Mewtwo,Decidueye,Decidueye,1,2,69.2,6/6,1,1
+2026-12-15 08:02:03,A,Decidueye,Charizard,Charizard,1,2,108.1,6/6,4,1
+2026-12-15 08:03:02,B,Braixen,Decidueye,Decidueye,1,2,90.6,6/6,11,1
+2026-12-15 08:04:02,A,Chandelure,Lucario,Chandelure,2,1,80.9,6/6,17,1
+2026-12-15 08:04:17,B,Croagunk,Machamp,Machamp,0,2,39.0,6/6,2,1
+2026-12-15 08:05:32,A,Croagunk,Garchomp,Garchomp,0,2,53.3,6/6,16,1
+2026-12-15 08:05:57,B,Braixen,Chandelure,Braixen,2,0,61.3,6/6,7,1
+2026-12-15 08:07:43,A,Weavile,Garchomp,Garchomp,1,2,96.7,6/6,5,1
+2026-12-15 08:08:07,B,Gengar,Empoleon,Gengar,2,1,96.3,6/6,12,1
+2026-12-15 08:09:42,B,Machamp,Gengar,Machamp,2,0,61.4,6/6,17,1
+2026-12-15 08:09:57,A,Decidueye,Croagunk,Decidueye,2,1,105.3,6/6,5,1
+2026-12-15 08:11:18,B,Darkrai,Machamp,Machamp,0,2,58.4,6/6,3,1
+2026-12-15 08:11:38,A,Decidueye,Suicune,Suicune,0,2,66.2,6/6,11,1
+2026-12-15 08:13:34,B,Lucario,Suicune,Lucario,2,1,98.3,6/6,16,1
+2026-12-15 08:13:48,A,Suicune,Empoleon,Suicune,2,1,92.0,6/6,3,1
+2026-12-15 08:15:27,A,Pikachu,Lucario,Lucario,0,2,67.7,6/6,2,1
+2026-12-15 08:15:39,B,Lucario,Gardevoir,Lucario,2,1,90.6,6/6,15,1
+2026-12-15 08:17:30,A,Decidueye,Aegislash,Decidueye,2,1,84.2,6/6,17,1
+2026-12-15 08:17:48,B,Suicune,Croagunk,Croagunk,1,2,90.8,6/6,0,1
+2026-12-15 08:20:07,A,Gengar,Decidueye,Decidueye,1,2,115.8,6/6,11,1
+2026-12-15 08:20:15,B,Chandelure,Sceptile,Chandelure,2,1,117.7,6/6,4,1
+2026-12-15 08:21:37,A,Decidueye,Blastoise,Blastoise,0,2,54.4,6/6,0,1
+2026-12-15 08:21:42,B,Charizard,Pikachu,Charizard,2,0,51.7,6/6,3,1
+2026-12-15 08:23:35,B,Garchomp,Lucario,Lucario,1,2,77.1,6/6,5,1
+2026-12-15 08:23:39,A,Aegislash,Darkrai,Aegislash,2,1,85.3,6/6,7,1
+2026-12-15 08:26:06,B,Croagunk,Scizor,Croagunk,2,1,112.6,6/6,7,1
+2026-12-15 08:26:37,A,Darkrai,Empoleon,Empoleon,1,2,139.1,6/6,16,1
+2026-12-15 08:27:31,B,Empoleon,Scizor,Scizor,0,2,51.4,6/6,10,1
+2026-12-15 08:28:12,A,Gengar,Aegislash,Gengar,2,1,57.8,6/6,3,1
+2026-12-15 08:28:49,B,Gardevoir,Sceptile,Sceptile,0,2,43.4,6/6,11,1
+2026-12-15 08:30:03,A,Gardevoir,Empoleon,Gardevoir,2,1,76.8,6/6,11,1
+2026-12-15 08:30:12,B,Sceptile,Lucario,Sceptile,2,0,51.9,6/6,4,1
+2026-12-15 08:32:14,B,Gardevoir,Braixen,Gardevoir,2,1,85.2,6/6,5,1
+2026-12-15 08:32:35,A,Shadow Mewtwo,Chandelure,Chandelure,1,2,51.5,6/6,15,1
+2026-12-15 08:33:22,B,Shadow Mewtwo,Charizard,Charizard,0,2,33.6,6/6,16,1
+2026-12-15 08:33:51,A,Darkrai,Lucario,Lucario,0,2,42.5,6/6,2,1
+2026-12-15 08:34:36,B,Scizor,Blastoise,Scizor,2,0,41.9,6/6,11,1
+2026-12-15 08:35:12,A,Gardevoir,Blaziken,Blaziken,1,2,43.8,6/6,4,1
+2026-12-15 08:36:09,B,Aegislash,Croagunk,Croagunk,0,2,54.2,6/6,6,1
+2026-12-15 08:36:59,A,Charizard,Suicune,Charizard,2,1,74.5,6/6,8,1
+2026-12-15 08:37:42,B,Mewtwo,Machamp,Mewtwo,2,0,57.5,6/6,2,1
+2026-12-15 08:38:24,A,Darkrai,Gengar,Darkrai,2,0,54.4,6/6,1,1
+2026-12-15 08:40:49,B,Croagunk,Suicune,Suicune,1,2,73.9,6/6,9,1
+2026-12-15 08:41:58,A,Croagunk,Empoleon,Empoleon,0,2,60.3,6/6,15,1
+2026-12-15 08:42:30,B,Braixen,Pikachu,Pikachu,1,2,65.6,6/6,1,1
+2026-12-15 08:43:55,B,Weavile,Machamp,Weavile,2,0,46.2,6/6,9,1
+2026-12-15 08:45:12,A,Garchomp,Charizard,Charizard,1,2,64.1,6/6,6,1
+2026-12-15 08:45:42,B,Charizard,Scizor,Scizor,1,2,72.2,6/6,6,1
+2026-12-15 08:46:44,A,Empoleon,Garchomp,Empoleon,2,0,58.5,6/6,1,1
+2026-12-15 08:46:50,B,Charizard,Gengar,Charizard,2,0,35.2,6/6,17,1
+2026-12-15 08:48:12,B,Aegislash,Decidueye,Decidueye,0,2,49.4,6/6,8,1
+2026-12-15 08:48:15,A,Mewtwo,Decidueye,Mewtwo,2,0,51.4,6/6,14,1
+2026-12-15 08:49:35,B,Garchomp,Machamp,Machamp,0,2,49.8,6/6,6,1
+2026-12-15 08:49:43,A,Empoleon,Shadow Mewtwo,Empoleon,2,1,53.1,6/6,11,1
+2026-12-15 08:51:29,B,Gardevoir,Scizor,Gardevoir,2,1,80.4,6/6,12,1
+2026-12-15 08:51:50,A,Braixen,Blastoise,Braixen,2,1,88.5,6/6,13,1
+2026-12-15 08:53:11,A,Pikachu,Shadow Mewtwo,Pikachu,2,0,43.0,6/6,0,1
+2026-12-15 08:53:17,B,Chandelure,Gardevoir,Gardevoir,1,2,72.2,6/6,15,1
+2026-12-15 08:54:52,A,Croagunk,Lucario,Lucario,0,2,67.1,6/6,1,1
+2026-12-15 08:55:07,B,Braixen,Empoleon,Braixen,2,1,76.3,6/6,12,1
+2026-12-15 08:56:24,A,Gengar,Scizor,Gengar,2,0,52.9,6/6,13,1
+2026-12-15 08:56:34,B,Scizor,Empoleon,Empoleon,0,2,53.1,6/6,1,1
+2026-12-15 08:58:20,A,Machamp,Pikachu Libre,Machamp,2,1,83.2,6/6,13,1
+2026-12-15 08:58:27,B,Blastoise,Croagunk,Blastoise,2,1,72.8,6/6,7,1
+2026-12-15 08:59:54,A,Pikachu,Gengar,Pikachu,2,1,60.8,6/6,1,1
+2026-12-15 09:00:06,B,Pikachu Libre,Shadow Mewtwo,Pikachu Libre,2,1,67.0,6/6,1,1
+2026-12-15 09:01:17,A,Braixen,Sceptile,Sceptile,0,2,49.3,6/6,3,1
+2026-12-15 09:01:50,B,Lucario,Empoleon,Empoleon,1,2,73.0,6/6,13,1
+2026-12-15 09:02:42,A,Mewtwo,Pikachu,Pikachu,0,2,49.8,6/6,13,1
+2026-12-15 09:03:34,B,Empoleon,Suicune,Suicune,1,2,72.1,6/6,12,1
+2026-12-15 09:04:34,A,Sceptile,Weavile,Weavile,1,2,79.6,6/6,4,1
+2026-12-15 09:05:11,B,Charizard,Mewtwo,Charizard,2,1,62.0,6/6,2,1
+2026-12-15 09:06:26,A,Lucario,Weavile,Weavile,1,2,80.2,6/6,17,1
+2026-12-15 09:06:51,B,Weavile,Lucario,Weavile,2,1,70.2,6/6,8,1
+2026-12-15 09:07:56,A,Pikachu Libre,Blaziken,Blaziken,1,2,59.6,6/6,10,1
+2026-12-15 09:08:42,B,Darkrai,Decidueye,Decidueye,1,2,77.9,6/6,15,1
+2026-12-15 09:09:25,A,Gengar,Shadow Mewtwo,Gengar,2,1,55.3,6/6,14,1
+2026-12-15 09:10:31,B,Weavile,Gardevoir,Gardevoir,1,2,74.8,6/6,6,1
+2026-12-15 09:10:42,A,Croagunk,Shadow Mewtwo,Shadow Mewtwo,0,2,43.2,6/6,8,1
+2026-12-15 09:11:50,B,Machamp,Lucario,Lucario,0,2,48.0,6/6,0,1
+2026-12-15 09:12:35,A,Croagunk,Gardevoir,Gardevoir,1,2,75.9,6/6,17,1
+2026-12-15 09:13:10,B,Aegislash,Sceptile,Aegislash,2,0,48.7,6/6,0,1
+2026-12-15 09:14:04,A,Empoleon,Chandelure,Empoleon,2,1,54.5,6/6,4,1
+2026-12-15 09:14:42,B,Pikachu,Croagunk,Pikachu,2,0,52.4,6/6,13,1
+2026-12-15 09:15:30,A,Shadow Mewtwo,Gengar,Shadow Mewtwo,2,1,46.1,6/6,5,1
+2026-12-15 09:16:17,B,Chandelure,Aegislash,Chandelure,2,1,56.9,6/6,13,1
+2026-12-15 09:17:02,A,Blaziken,Chandelure,Blaziken,2,1,58.5,6/6,6,1
+2026-12-15 09:18:00,B,Sceptile,Darkrai,Darkrai,1,2,67.5,6/6,16,1
+2026-12-15 09:19:07,A,Croagunk,Blastoise,Blastoise,1,2,87.8,6/6,16,1
+2026-12-15 09:19:32,B,Aegislash,Machamp,Machamp,1,2,59.6,6/6,14,1
+2026-12-15 09:20:27,A,Chandelure,Blaziken,Chandelure,2,0,45.5,6/6,15,1
+2026-12-15 09:20:52,B,Lucario,Aegislash,Aegislash,0,2,42.0,6/6,4,1
+2026-12-15 09:21:58,A,Garchomp,Chandelure,Chandelure,0,2,55.2,6/6,5,1
+2026-12-15 09:22:16,B,Aegislash,Gengar,Aegislash,2,1,50.7,6/6,12,1
+2026-12-15 09:23:13,A,Weavile,Suicune,Suicune,0,2,43.9,6/6,16,1
+2026-12-15 09:24:18,B,Darkrai,Braixen,Braixen,1,2,88.9,6/6,1,1
+2026-12-15 09:25:03,A,Blastoise,Blaziken,Blastoise,2,1,76.6,6/6,3,1
+2026-12-15 09:26:21,B,Charizard,Gardevoir,Charizard,2,1,82.9,6/6,16,1
+2026-12-15 09:26:53,A,Blastoise,Charizard,Blastoise,2,1,77.5,6/6,6,1
+2026-12-15 09:28:06,B,Scizor,Blaziken,Scizor,2,1,73.1,6/6,12,1
+2026-12-15 09:28:24,A,Pikachu,Suicune,Pikachu,2,0,56.6,6/6,1,1
+2026-12-15 09:29:58,B,Pikachu Libre,Garchomp,Garchomp,1,2,78.9,6/6,0,1
+2026-12-15 09:30:12,A,Gengar,Pikachu Libre,Pikachu Libre,1,2,76.3,6/6,11,1
+2026-12-15 09:31:18,B,Aegislash,Pikachu Libre,Pikachu Libre,0,2,47.0,6/6,17,1
+2026-12-15 09:31:30,A,Machamp,Weavile,Machamp,2,0,46.3,6/6,0,1
+2026-12-15 09:33:28,B,Charizard,Braixen,Braixen,1,2,92.7,6/6,17,1
+2026-12-15 09:33:34,A,Croagunk,Pikachu Libre,Pikachu Libre,1,2,90.0,6/6,5,1
+2026-12-15 09:35:09,B,Scizor,Lucario,Lucario,0,2,65.5,6/6,5,1
+2026-12-15 09:35:15,A,Shadow Mewtwo,Aegislash,Aegislash,1,2,66.0,6/6,11,1
+2026-12-15 09:36:34,B,Machamp,Blastoise,Blastoise,0,2,49.3,6/6,6,1
+2026-12-15 09:36:59,A,Gardevoir,Machamp,Gardevoir,2,1,72.0,6/6,7,1
+2026-12-15 09:38:10,B,Suicune,Decidueye,Suicune,2,0,61.4,6/6,2,1
+2026-12-15 09:38:42,A,Pikachu,Mewtwo,Pikachu,2,1,70.9,6/6,4,1
+2026-12-15 09:40:02,B,Mewtwo,Darkrai,Mewtwo,2,1,81.9,6/6,13,1
+2026-12-15 09:40:35,A,Mewtwo,Braixen,Mewtwo,2,1,78.2,6/6,9,1
+2026-12-15 09:41:24,B,Charizard,Darkrai,Charizard,2,0,47.2,6/6,12,1
+2026-12-15 09:42:03,A,Weavile,Charizard,Weavile,2,0,54.3,6/6,0,1
+2026-12-15 09:42:51,B,Chandelure,Braixen,Braixen,0,2,55.2,6/6,16,1
+2026-12-15 09:43:22,A,Blaziken,Empoleon,Blaziken,2,0,46.3,6/6,11,1
+2026-12-15 09:44:09,B,Empoleon,Gengar,Empoleon,2,0,41.9,6/6,3,1
+2026-12-15 09:44:52,A,Scizor,Mewtwo,Mewtwo,0,2,53.1,6/6,7,1
+2026-12-15 09:45:38,B,Empoleon,Mewtwo,Mewtwo,0,2,51.4,6/6,6,1
+2026-12-15 09:47:09,A,Machamp,Pikachu,Pikachu,1,2,96.9,6/6,12,1
+2026-12-15 09:47:13,B,Empoleon,Sceptile,Sceptile,0,2,57.3,6/6,9,1
+2026-12-15 09:48:44,B,Blaziken,Shadow Mewtwo,Shadow Mewtwo,0,2,53.2,6/6,4,1
+2026-12-15 09:48:48,A,Blastoise,Braixen,Braixen,0,2,64.0,6/6,4,1
+2026-12-15 09:49:51,B,Mewtwo,Empoleon,Empoleon,0,2,32.0,6/6,15,1
+2026-12-15 09:50:28,A,Sceptile,Pikachu,Sceptile,2,0,63.9,6/6,7,1
+2026-12-15 09:51:13,B,Empoleon,Braixen,Braixen,0,2,48.7,6/6,3,1
+2026-12-15 09:51:49,A,Lucario,Machamp,Lucario,2,0,47.2,6/6,9,1
+2026-12-15 09:52:44,B,Shadow Mewtwo,Suicune,Shadow Mewtwo,2,1,57.0,6/6,5,1
+2026-12-15 09:53:07,A,Charizard,Blaziken,Charizard,2,0,42.2,6/6,16,1
+2026-12-15 09:54:30,B,Lucario,Scizor,Scizor,0,2,67.4,6/6,14,1
+2026-12-15 09:54:49,A,Croagunk,Mewtwo,Mewtwo,0,2,65.6,6/6,3,1
+2026-12-15 09:56:10,A,Sceptile,Shadow Mewtwo,Sceptile,2,0,46.8,6/6,2,1
+2026-12-15 09:56:18,B,Scizor,Suicune,Scizor,2,1,75.9,6/6,4,1
+2026-12-15 09:58:07,B,Gardevoir,Pikachu Libre,Gardevoir,2,1,76.7,6/6,10,1
+2026-12-15 09:58:25,A,Garchomp,Decidueye,Garchomp,2,1,99.3,6/6,9,1
+2026-12-15 09:59:49,B,Darkrai,Charizard,Charizard,0,2,63.8,6/6,3,1
+2026-12-15 09:59:54,A,Aegislash,Chandelure,Chandelure,0,2,52.0,6/6,4,1
+2026-12-15 10:01:10,B,Blastoise,Shadow Mewtwo,Blastoise,2,0,44.9,6/6,3,1
+2026-12-15 10:01:38,A,Pikachu Libre,Chandelure,Pikachu Libre,2,1,69.5,6/6,12,1
+2026-12-15 10:03:20,B,Sceptile,Pikachu Libre,Pikachu Libre,1,2,91.1,6/6,8,1
+2026-12-15 10:03:31,A,Mewtwo,Suicune,Suicune,1,2,76.2,6/6,0,1
+2026-12-15 10:04:36,B,Shadow Mewtwo,Pikachu,Pikachu,0,2,40.2,6/6,9,1
+2026-12-15 10:05:09,A,Shadow Mewtwo,Croagunk,Shadow Mewtwo,2,1,61.1,6/6,17,1
+2026-12-15 10:06:00,B,Machamp,Blaziken,Machamp,2,0,47.7,6/6,7,1
+2026-12-15 10:06:23,A,Aegislash,Blaziken,Aegislash,2,0,39.3,6/6,2,1
+2026-12-15 10:07:46,B,Empoleon,Blastoise,Empoleon,2,1,75.8,6/6,1,1
+2026-12-15 10:08:36,A,Pikachu Libre,Machamp,Machamp,1,2,100.0,6/6,4,1
+2026-12-15 10:09:30,B,Aegislash,Empoleon,Empoleon,1,2,68.4,6/6,9,1
+2026-12-15 10:10:41,A,Machamp,Decidueye,Machamp,2,1,94.7,6/6,13,1
+2026-12-15 10:11:11,B,Braixen,Gengar,Braixen,2,1,63.3,6/6,15,1
+2026-12-15 10:12:38,A,Suicune,Machamp,Suicune,2,1,79.4,6/6,8,1
+2026-12-15 10:13:03,B,Chandelure,Gengar,Chandelure,2,1,74.6,6/6,16,1
+2026-12-15 10:14:28,A,Braixen,Mewtwo,Braixen,2,1,75.6,6/6,0,1
+2026-12-15 10:14:49,B,Scizor,Gengar,Gengar,1,2,68.5,6/6,4,1
+2026-12-15 10:16:25,A,Scizor,Weavile,Scizor,2,1,81.0,6/6,5,1
+2026-12-15 10:16:54,B,Weavile,Empoleon,Empoleon,1,2,85.7,6/6,4,1
+2026-12-15 10:17:58,A,Scizor,Pikachu,Pikachu,0,2,60.1,6/6,8,1
+2026-12-15 10:19:28,B,Gengar,Charizard,Charizard,1,2,56.2,6/6,8,1
+2026-12-15 10:19:29,A,Gengar,Sceptile,Sceptile,0,2,54.3,6/6,12,1
+2026-12-15 10:21:00,B,Decidueye,Gengar,Decidueye,2,0,57.8,6/6,2,1
+2026-12-15 10:21:18,A,Gardevoir,Weavile,Gardevoir,2,1,74.2,6/6,15,1
+2026-12-15 10:22:38,B,Pikachu Libre,Gengar,Pikachu Libre,2,1,59.8,6/6,2,1
+2026-12-15 10:23:07,A,Pikachu,Blastoise,Pikachu,2,1,73.0,6/6,8,1
+2026-12-15 10:23:57,B,Croagunk,Charizard,Charizard,0,2,40.2,6/6,2,1
+2026-12-15 10:25:18,B,Garchomp,Weavile,Weavile,0,2,44.3,6/6,14,1
+2026-12-15 10:25:56,A,Gengar,Chandelure,Gengar,2,1,67.7,6/6,7,1
+2026-12-15 10:26:30,B,Pikachu,Charizard,Pikachu,2,0,37.5,6/6,12,1
+2026-12-15 10:27:37,A,Garchomp,Braixen,Braixen,1,2,67.7,6/6,4,1
+2026-12-15 10:28:11,B,Braixen,Suicune,Braixen,2,1,67.4,6/6,6,1
+2026-12-15 10:28:44,A,Sceptile,Blaziken,Sceptile,2,0,33.9,6/6,11,1
+2026-12-15 10:29:49,B,Weavile,Croagunk,Croagunk,0,2,58.4,6/6,1,1
+2026-12-15 10:30:10,A,Empoleon,Lucario,Lucario,0,2,47.7,6/6,4,1
+2026-12-15 10:31:11,B,Croagunk,Pikachu,Pikachu,0,2,50.9,6/6,4,1
+2026-12-15 10:31:36,A,Charizard,Weavile,Charizard,2,0,51.2,6/6,9,1
+2026-12-15 10:32:47,A,Gardevoir,Charizard,Gardevoir,2,0,39.1,6/6,7,1
+2026-12-15 10:32:49,B,Blaziken,Pikachu Libre,Blaziken,2,1,64.3,6/6,1,1
+2026-12-15 10:34:11,A,Shadow Mewtwo,Darkrai,Darkrai,0,2,49.2,6/6,0,1
+2026-12-15 10:34:29,B,Garchomp,Empoleon,Empoleon,1,2,66.2,6/6,10,1
+2026-12-15 10:35:54,B,Machamp,Darkrai,Machamp,2,0,53.4,6/6,12,1
+2026-12-15 10:36:10,A,Croagunk,Weavile,Weavile,1,2,84.2,6/6,10,1
+2026-12-15 10:37:12,B,Croagunk,Gengar,Gengar,0,2,46.1,6/6,0,1
+2026-12-15 10:37:45,A,Mewtwo,Blastoise,Mewtwo,2,1,60.1,6/6,7,1
+2026-12-15 10:38:56,B,Machamp,Scizor,Machamp,2,1,65.6,6/6,15,1
+2026-12-15 10:39:11,A,Lucario,Shadow Mewtwo,Lucario,2,1,48.4,6/6,15,1
+2026-12-15 10:40:38,A,Scizor,Sceptile,Sceptile,0,2,48.4,6/6,10,1
+2026-12-15 10:40:55,B,Braixen,Croagunk,Braixen,2,1,85.0,6/6,9,1
+2026-12-15 10:42:03,A,Garchomp,Croagunk,Croagunk,0,2,49.0,6/6,7,1
+2026-12-15 10:43:06,B,Pikachu Libre,Darkrai,Darkrai,1,2,95.9,6/6,15,1
+2026-12-15 10:43:45,A,Charizard,Machamp,Machamp,1,2,66.3,6/6,1,1
+2026-12-15 10:45:04,B,Sceptile,Blastoise,Sceptile,2,1,80.3,6/6,10,1
+2026-12-15 10:45:17,A,Mewtwo,Gengar,Mewtwo,2,1,57.9,6/6,0,1
+2026-12-15 10:47:10,B,Blastoise,Gengar,Blastoise,2,1,88.8,6/6,13,1
+2026-12-15 10:47:11,A,Scizor,Shadow Mewtwo,Shadow Mewtwo,1,2,74.3,6/6,3,1
+2026-12-15 10:48:51,A,Gardevoir,Mewtwo,Gardevoir,2,1,63.0,6/6,8,1
+2026-12-15 10:49:17,B,Sceptile,Chandelure,Sceptile,2,1,90.1,6/6,13,1
+2026-12-15 10:50:31,B,Chandelure,Shadow Mewtwo,Chandelure,2,0,39.0,6/6,6,1
+2026-12-15 10:50:57,A,Pikachu,Empoleon,Pikachu,2,1,86.9,6/6,16,1
+2026-12-15 10:52:30,B,Scizor,Aegislash,Scizor,2,1,82.4,6/6,10,1
+2026-12-15 10:53:06,A,Garchomp,Pikachu,Pikachu,1,2,94.4,6/6,8,1
+2026-12-15 10:54:00,B,Scizor,Garchomp,Garchomp,0,2,55.0,6/6,2,1
+2026-12-15 10:54:59,A,Lucario,Decidueye,Decidueye,1,2,80.9,6/6,12,1
+2026-12-15 10:55:39,B,Gengar,Darkrai,Darkrai,1,2,62.0,6/6,10,1
+2026-12-15 10:57:09,A,Empoleon,Decidueye,Empoleon,2,1,97.6,6/6,8,1
+2026-12-15 10:57:19,B,Garchomp,Shadow Mewtwo,Shadow Mewtwo,1,2,69.5,6/6,12,1
+2026-12-15 10:59:09,B,Scizor,Decidueye,Decidueye,0,2,73.0,6/6,0,1
+2026-12-15 10:59:19,A,Gardevoir,Suicune,Gardevoir,2,1,94.3,6/6,14,1
+2026-12-15 11:00:31,B,Mewtwo,Shadow Mewtwo,Shadow Mewtwo,0,2,42.7,6/6,17,1
+2026-12-15 11:00:40,A,Mewtwo,Garchomp,Mewtwo,2,0,45.8,6/6,16,1
+2026-12-15 11:02:22,B,Charizard,Pikachu Libre,Charizard,2,1,76.1,6/6,4,1
+2026-12-15 11:02:26,A,Blastoise,Weavile,Blastoise,2,1,69.8,6/6,5,1
+2026-12-15 11:03:54,B,Scizor,Pikachu Libre,Pikachu Libre,0,2,59.9,6/6,9,1
+2026-12-15 11:03:59,A,Sceptile,Scizor,Scizor,0,2,58.3,6/6,1,1
+2026-12-15 11:05:20,B,Blaziken,Lucario,Blaziken,2,0,50.3,6/6,15,1
+2026-12-15 11:05:43,A,Blastoise,Gardevoir,Gardevoir,1,2,70.2,6/6,12,1
+2026-12-15 11:07:18,B,Darkrai,Blastoise,Blastoise,1,2,84.5,6/6,17,1
+2026-12-15 11:07:23,A,Pikachu Libre,Croagunk,Croagunk,0,2,66.6,6/6,14,1
+2026-12-15 11:08:53,B,Chandelure,Weavile,Chandelure,2,0,56.3,6/6,8,1
+2026-12-15 11:09:20,A,Pikachu Libre,Sceptile,Sceptile,1,2,87.2,6/6,17,1
+2026-12-15 11:10:14,B,Blastoise,Pikachu,Blastoise,2,0,42.7,6/6,17,1
+2026-12-15 11:10:39,A,Chandelure,Darkrai,Chandelure,2,0,46.4,6/6,11,1
+2026-12-15 11:11:45,B,Pikachu,Gardevoir,Pikachu,2,0,51.3,6/6,0,1
+2026-12-15 11:12:34,A,Blaziken,Suicune,Blaziken,2,1,80.6,6/6,5,1
+2026-12-15 11:13:41,B,Darkrai,Chandelure,Chandelure,1,2,77.8,6/6,2,1
+2026-12-15 11:14:47,A,Blaziken,Darkrai,Blaziken,2,1,102.1,6/6,9,1
+2026-12-15 11:15:59,B,Sceptile,Machamp,Sceptile,2,1,99.6,6/6,5,1
+2026-12-15 11:17:08,A,Darkrai,Pikachu Libre,Pikachu Libre,1,2,107.9,6/6,6,1
+2026-12-15 11:17:16,B,Gengar,Machamp,Machamp,0,2,43.2,6/6,8,1
+2026-12-15 11:18:56,A,Suicune,Chandelure,Suicune,2,0,70.8,6/6,16,1
+2026-12-15 11:19:14,B,Darkrai,Aegislash,Aegislash,1,2,85.6,6/6,16,1
+2026-12-15 11:20:22,A,Shadow Mewtwo,Braixen,Braixen,0,2,53.3,6/6,14,1
+2026-12-15 11:20:43,B,Gardevoir,Decidueye,Gardevoir,2,0,50.8,6/6,10,1
+2026-12-15 11:21:54,A,Darkrai,Pikachu,Pikachu,0,2,54.8,6/6,5,1
+2026-12-15 11:22:32,B,Suicune,Sceptile,Sceptile,1,2,76.1,6/6,12,1
+2026-12-15 11:24:05,B,Aegislash,Mewtwo,Mewtwo,0,2,59.7,6/6,15,1
+2026-12-15 11:24:07,A,Garchomp,Scizor,Garchomp,2,1,97.6,6/6,11,1
+2026-12-15 11:26:20,B,Pikachu Libre,Pikachu,Pikachu,1,2,102.2,6/6,6,1
+2026-12-15 11:26:24,A,Darkrai,Croagunk,Darkrai,2,1,101.3,6/6,4,1
+2026-12-15 11:27:49,B,Sceptile,Mewtwo,Mewtwo,0,2,52.4,6/6,6,1
+2026-12-15 11:28:07,A,Darkrai,Mewtwo,Mewtwo,1,2,69.1,6/6,4,1
+2026-12-15 11:29:41,B,Machamp,Chandelure,Chandelure,1,2,80.6,6/6,9,1
+2026-12-15 11:30:02,A,Blastoise,Lucario,Blastoise,2,1,77.8,6/6,14,1
+2026-12-15 11:31:13,B,Blaziken,Gengar,Gengar,1,2,60.4,6/6,14,1
+2026-12-15 11:31:40,A,Decidueye,Mewtwo,Decidueye,2,1,64.9,6/6,5,1
+2026-12-15 11:33:01,B,Gengar,Blaziken,Blaziken,1,2,76.4,6/6,5,1
+2026-12-15 11:33:23,A,Gengar,Weavile,Weavile,0,2,67.9,6/6,16,1
+2026-12-15 11:34:43,B,Chandelure,Pikachu,Chandelure,2,1,69.9,6/6,2,1
+2026-12-15 11:34:52,A,Gardevoir,Croagunk,Croagunk,0,2,56.7,6/6,8,1
+2026-12-15 11:36:25,B,Blaziken,Pikachu,Pikachu,0,2,63.9,6/6,0,1
+2026-12-15 11:36:47,A,Charizard,Chandelure,Charizard,2,1,85.6,6/6,0,1
+2026-12-15 11:38:37,B,Suicune,Pikachu,Pikachu,1,2,99.5,6/6,10,1
+2026-12-15 11:38:53,A,Blaziken,Croagunk,Blaziken,2,1,91.2,6/6,8,1
+2026-12-15 11:40:38,B,Croagunk,Aegislash,Aegislash,1,2,89.9,6/6,15,1
+2026-12-15 11:40:41,A,Croagunk,Braixen,Croagunk,2,0,74.8,6/6,0,1
+2026-12-15 11:42:37,A,Gardevoir,Blastoise,Gardevoir,2,1,82.1,6/6,3,1
+2026-12-15 11:42:39,B,Weavile,Braixen,Braixen,1,2,84.7,6/6,16,1
+2026-12-15 11:44:08,B,Pikachu,Pikachu Libre,Pikachu Libre,0,2,58.4,6/6,15,1
+2026-12-15 11:44:15,A,Blaziken,Scizor,Scizor,0,2,59.9,6/6,3,1
+2026-12-15 11:46:00,A,Blaziken,Weavile,Blaziken,2,1,74.5,6/6,6,1
+2026-12-15 11:46:13,B,Braixen,Garchomp,Braixen,2,1,90.5,6/6,13,1
+2026-12-15 11:47:26,A,Machamp,Suicune,Suicune,0,2,52.4,6/6,17,1
+2026-12-15 11:47:51,B,Blastoise,Darkrai,Darkrai,0,2,60.2,6/6,8,1
+2026-12-15 11:49:32,A,Garchomp,Gengar,Gengar,1,2,94.7,6/6,4,1
+2026-12-15 11:49:33,B,Pikachu Libre,Gardevoir,Pikachu Libre,2,0,71.6,6/6,1,1
+2026-12-15 11:51:15,B,Mewtwo,Lucario,Mewtwo,2,1,66.6,6/6,1,1
+2026-12-15 11:51:19,A,Pikachu,Weavile,Pikachu,2,0,68.8,6/6,2,1
+2026-12-15 11:52:49,A,Aegislash,Gardevoir,Gardevoir,1,2,56.4,6/6,11,1
+2026-12-15 11:53:18,B,Garchomp,Suicune,Garchomp,2,1,83.3,6/6,13,1
+2026-12-15 11:54:43,A,Decidueye,Empoleon,Empoleon,1,2,81.2,6/6,17,1
+2026-12-15 11:55:22,B,Lucario,Pikachu Libre,Pikachu Libre,1,2,85.3,6/6,12,1
+2026-12-15 11:55:54,A,Gengar,Blastoise,Gengar,2,0,36.9,6/6,4,1
+2026-12-15 11:57:01,B,Charizard,Garchomp,Garchomp,1,2,67.9,6/6,15,1
+2026-12-15 11:57:33,A,Shadow Mewtwo,Blaziken,Blaziken,1,2,59.9,6/6,13,1
+2026-12-15 11:58:39,B,Machamp,Croagunk,Machamp,2,0,59.8,6/6,11,1
+2026-12-15 11:58:56,A,Aegislash,Weavile,Weavile,0,2,51.2,6/6,4,1
+2026-12-15 12:00:29,B,Scizor,Braixen,Scizor,2,1,77.3,6/6,13,1
+2026-12-15 12:00:43,A,Gengar,Croagunk,Croagunk,1,2,68.1,6/6,9,1
+2026-12-15 12:01:53,A,Pikachu,Aegislash,Pikachu,2,0,35.4,6/6,7,1
+2026-12-15 12:03:31,B,Decidueye,Chandelure,Decidueye,2,1,78.2,6/6,3,1
+2026-12-15 12:03:43,A,Blaziken,Mewtwo,Mewtwo,1,2,72.1,6/6,17,1
+2026-12-15 12:05:04,B,Chandelure,Croagunk,Chandelure,2,0,56.4,6/6,10,1
+2026-12-15 12:05:40,A,Suicune,Blastoise,Suicune,2,1,83.9,6/6,13,1
+2026-12-15 12:06:55,B,Decidueye,Machamp,Decidueye,2,0,72.5,6/6,4,1
+2026-12-15 12:07:26,A,Weavile,Scizor,Scizor,0,2,74.8,6/6,14,1
+2026-12-15 12:08:10,B,Aegislash,Shadow Mewtwo,Shadow Mewtwo,0,2,32.8,6/6,2,1
+2026-12-15 12:09:58,B,Charizard,Blastoise,Blastoise,1,2,74.9,6/6,15,1
+2026-12-15 12:10:01,A,Lucario,Darkrai,Darkrai,0,2,52.7,6/6,11,1
+2026-12-15 12:11:06,B,Gengar,Gardevoir,Gardevoir,0,2,32.2,6/6,14,1
+2026-12-15 12:11:22,A,Garchomp,Darkrai,Garchomp,2,0,48.3,6/6,8,1
+2026-12-15 12:12:56,B,Braixen,Charizard,Braixen,2,1,80.2,6/6,8,1
+2026-12-15 12:13:03,A,Weavile,Blaziken,Blaziken,1,2,66.5,6/6,15,1
+2026-12-15 12:14:37,A,Darkrai,Scizor,Scizor,0,2,58.3,6/6,8,1
+2026-12-15 12:14:38,B,Chandelure,Mewtwo,Mewtwo,1,2,66.1,6/6,1,1
+2026-12-15 12:16:36,A,Scizor,Croagunk,Croagunk,1,2,81.0,6/6,16,1
+2026-12-15 12:16:37,B,Pikachu Libre,Scizor,Pikachu Libre,2,1,84.3,6/6,0,1
+2026-12-15 12:18:00,B,Garchomp,Blastoise,Blastoise,0,2,47.1,6/6,2,1
+2026-12-15 12:18:05,A,Lucario,Garchomp,Lucario,2,0,52.8,6/6,14,1
+2026-12-15 12:19:42,B,Aegislash,Braixen,Braixen,1,2,68.3,6/6,3,1
+2026-12-15 12:19:55,A,Chandelure,Suicune,Suicune,1,2,76.8,6/6,7,1
+2026-12-15 12:21:27,A,Blaziken,Charizard,Charizard,1,2,58.1,6/6,7,1
+2026-12-15 12:21:46,B,Suicune,Scizor,Scizor,1,2,87.4,6/6,13,1
+2026-12-15 12:23:06,A,Shadow Mewtwo,Weavile,Weavile,1,2,60.8,6/6,6,1
+2026-12-15 12:23:08,B,Aegislash,Scizor,Aegislash,2,0,50.4,6/6,1,1
+2026-12-15 12:24:27,B,Braixen,Shadow Mewtwo,Braixen,2,0,40.6,6/6,5,1
+2026-12-15 12:24:38,A,Empoleon,Croagunk,Croagunk,0,2,59.0,6/6,6,1
+2026-12-15 12:25:48,B,Decidueye,Blaziken,Decidueye,2,0,41.1,6/6,1,1
+2026-12-15 12:26:13,A,Darkrai,Blaziken,Darkrai,2,1,60.6,6/6,0,1
+2026-12-15 12:27:15,B,Blaziken,Blastoise,Blaziken,2,0,44.2,6/6,12,1
+2026-12-15 12:27:39,A,Empoleon,Blaziken,Empoleon,2,1,48.2,6/6,2,1
+2026-12-15 12:29:04,B,Sceptile,Empoleon,Empoleon,1,2,72.8,6/6,0,1
+2026-12-15 12:29:26,A,Weavile,Gengar,Weavile,2,1,72.3,6/6,7,1
+2026-12-15 12:30:24,B,Gengar,Mewtwo,Mewtwo,1,2,48.7,6/6,9,1
+2026-12-15 12:30:54,A,Blastoise,Pikachu Libre,Pikachu Libre,0,2,54.5,6/6,0,1
+2026-12-15 12:32:07,B,Lucario,Sceptile,Lucario,2,1,72.6,6/6,13,1
+2026-12-15 12:32:22,A,Garchomp,Blaziken,Blaziken,0,2,51.5,6/6,3,1
+2026-12-15 12:33:18,B,Charizard,Shadow Mewtwo,Charizard,2,0,37.0,6/6,7,1
+2026-12-15 12:33:36,A,Weavile,Mewtwo,Weavile,2,0,42.8,6/6,10,1
+2026-12-15 12:34:52,B,Shadow Mewtwo,Pikachu Libre,Pikachu Libre,1,2,62.5,6/6,10,1
+2026-12-15 12:34:59,A,Braixen,Aegislash,Braixen,2,0,47.2,6/6,12,1
+2026-12-15 12:36:36,B,Mewtwo,Weavile,Mewtwo,2,1,69.1,6/6,1,1
+2026-12-15 12:36:44,A,Weavile,Darkrai,Darkrai,0,2,66.3,6/6,2,1
+2026-12-15 12:38:32,A,Blaziken,Decidueye,Decidueye,1,2,77.5,6/6,10,1
+2026-12-15 12:38:33,B,Machamp,Sceptile,Machamp,2,1,81.1,6/6,14,1
+2026-12-15 12:40:10,B,Weavile,Chandelure,Chandelure,0,2,65.1,6/6,17,1
+2026-12-15 12:40:13,A,Shadow Mewtwo,Empoleon,Empoleon,1,2,68.4,6/6,2,1
+2026-12-15 12:41:47,B,Aegislash,Garchomp,Aegislash,2,1,61.7,6/6,10,1
+2026-12-15 12:42:13,A,Braixen,Gardevoir,Braixen,2,1,87.6,6/6,14,1
+2026-12-15 12:43:02,B,Suicune,Darkrai,Suicune,2,0,39.4,6/6,1,1
+2026-12-15 12:43:49,A,Shadow Mewtwo,Sceptile,Shadow Mewtwo,2,1,61.1,6/6,11,1
+2026-12-15 12:44:49,B,Pikachu Libre,Blastoise,Blastoise,1,2,73.9,6/6,9,1
+2026-12-15 12:45:57,A,Gardevoir,Pikachu,Gardevoir,2,1,89.8,6/6,9,1
+2026-12-15 12:47:05,B,Suicune,Braixen,Braixen,1,2,103.6,6/6,15,1
+2026-12-15 12:47:32,A,Chandelure,Empoleon,Chandelure,2,0,61.3,6/6,13,1
+2026-12-15 12:48:33,B,Suicune,Mewtwo,Suicune,2,0,55.3,6/6,9,1
+2026-12-15 12:49:45,A,Machamp,Charizard,Machamp,2,1,97.2,6/6,10,1
+2026-12-15 12:50:20,B,Mewtwo,Charizard,Charizard,1,2,74.8,6/6,11,1
+2026-12-15 12:51:18,A,Pikachu,Darkrai,Darkrai,0,2,56.2,6/6,14,1
+2026-12-15 12:51:42,B,Pikachu,Machamp,Pikachu,2,0,47.6,6/6,3,1
+2026-12-15 12:52:36,A,Gardevoir,Garchomp,Gardevoir,2,0,46.6,6/6,12,1
+2026-12-15 12:53:51,B,Suicune,Garchomp,Garchomp,1,2,96.4,6/6,4,1
+2026-12-15 12:54:41,A,Pikachu Libre,Decidueye,Decidueye,1,2,88.6,6/6,16,1
+2026-12-15 12:55:42,B,Pikachu,Garchomp,Pikachu,2,1,80.7,6/6,17,1
+2026-12-15 12:56:43,A,Pikachu Libre,Braixen,Pikachu Libre,2,1,87.5,6/6,11,1
+2026-12-15 12:57:19,B,Aegislash,Pikachu,Aegislash,2,1,62.8,6/6,16,1
+2026-12-15 12:58:30,A,Blastoise,Chandelure,Blastoise,2,1,69.6,6/6,5,1
+2026-12-15 12:58:42,B,Shadow Mewtwo,Garchomp,Garchomp,0,2,49.1,6/6,3,1
+2026-12-15 13:00:18,A,Machamp,Braixen,Braixen,0,2,69.4,6/6,8,1
+2026-12-15 13:01:01,B,Weavile,Pikachu,Weavile,2,1,106.4,6/6,11,1
+2026-12-15 13:02:19,A,Lucario,Croagunk,Lucario,2,1,89.6,6/6,10,1
+2026-12-15 13:02:31,B,Sceptile,Braixen,Sceptile,2,0,57.1,6/6,12,1
+2026-12-15 13:04:18,B,Sceptile,Aegislash,Sceptile,2,1,72.1,6/6,9,1
+2026-12-15 13:04:30,A,Empoleon,Darkrai,Empoleon,2,1,90.3,6/6,7,1
+2026-12-15 13:06:09,B,Mewtwo,Blaziken,Mewtwo,2,1,75.3,6/6,8,1
+2026-12-15 13:06:18,A,Lucario,Blaziken,Blaziken,1,2,72.7,6/6,6,1
+2026-12-15 13:08:13,A,Pikachu,Sceptile,Sceptile,0,2,84.1,6/6,16,1
+2026-12-15 13:08:32,B,Decidueye,Pikachu,Pikachu,1,2,109.1,6/6,6,1
+2026-12-15 13:10:04,A,Empoleon,Gardevoir,Empoleon,2,1,76.8,6/6,2,1
+2026-12-15 13:10:29,B,Braixen,Pikachu Libre,Braixen,2,1,84.5,6/6,2,1
+2026-12-15 13:12:25,A,Sceptile,Croagunk,Croagunk,1,2,103.9,6/6,15,1
+2026-12-15 13:12:28,B,Decidueye,Sceptile,Sceptile,0,2,82.3,6/6,8,1
+2026-12-15 13:14:02,B,Gengar,Suicune,Suicune,0,2,58.6,6/6,15,1
+2026-12-15 13:14:13,A,Suicune,Aegislash,Suicune,2,1,74.9,6/6,12,1
+2026-12-15 13:15:31,B,Blaziken,Braixen,Braixen,0,2,56.3,6/6,5,1
+2026-12-15 13:16:12,A,Suicune,Weavile,Suicune,2,1,88.5,6/6,7,1
+2026-12-15 13:17:09,B,Shadow Mewtwo,Blastoise,Shadow Mewtwo,2,1,61.8,6/6,12,1
+2026-12-15 13:17:34,A,Chandelure,Machamp,Chandelure,2,0,50.3,6/6,0,1
+2026-12-15 13:18:41,B,Weavile,Sceptile,Sceptile,0,2,57.7,6/6,13,1
+2026-12-15 13:19:00,A,Pikachu Libre,Mewtwo,Mewtwo,0,2,48.6,6/6,5,1
+2026-12-15 13:20:37,B,Blastoise,Empoleon,Empoleon,1,2,85.7,6/6,10,1
+2026-12-15 13:21:03,A,Suicune,Lucario,Suicune,2,1,90.6,6/6,7,1
+2026-12-15 13:22:27,A,Aegislash,Darkrai,Darkrai,0,2,50.0,6/6,12,2
+2026-12-15 13:22:44,B,Sceptile,Gardevoir,Gardevoir,1,2,88.1,6/6,2,1
+2026-12-15 13:24:03,A,Empoleon,Decidueye,Empoleon,2,0,62.9,6/6,13,2
+2026-12-15 13:24:46,B,Scizor,Empoleon,Scizor,2,1,89.6,6/6,6,2
